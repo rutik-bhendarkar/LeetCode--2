@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0518-coin-change-ii) |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Manacher
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0836-rectangle-overlap) |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3871-count-commas-in-range-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/3871-count-commas-in-range-ii) |
 ## Array
 |  |
@@ -107,4 +109,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+## Combinatorics
+|  |
+| ------- |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+## Prefix Sum
+|  |
+| ------- |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 <!---LeetCode Topics End-->
