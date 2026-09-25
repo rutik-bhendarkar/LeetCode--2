@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0583-delete-operation-for-two-strings) |
 | [1092-shortest-common-supersequence](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1092-shortest-common-supersequence) |
+| [1096-brace-expansion-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1096-brace-expansion-ii) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0322-coin-change) |
+| [1096-brace-expansion-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1096-brace-expansion-ii) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1096-brace-expansion-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1096-brace-expansion-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -114,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0494-target-sum) |
+| [1096-brace-expansion-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1096-brace-expansion-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
@@ -127,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1096-brace-expansion-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1096-brace-expansion-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Matrix
@@ -171,4 +176,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3525-find-x-value-of-array-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/3525-find-x-value-of-array-ii) |
+## Stack
+|  |
+| ------- |
+| [1096-brace-expansion-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1096-brace-expansion-ii) |
 <!---LeetCode Topics End-->
