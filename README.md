@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0518-coin-change-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0583-delete-operation-for-two-strings) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [1092-shortest-common-supersequence](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1092-shortest-common-supersequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0518-coin-change-ii) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0835-image-overlap](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0835-image-overlap) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0044-wildcard-matching) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Combinatorics
