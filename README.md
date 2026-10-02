@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0300-longest-increasing-subsequence](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0494-target-sum) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0300-longest-increasing-subsequence](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0494-target-sum) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -217,4 +220,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
