@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1092-shortest-common-supersequence) |
 | [1096-brace-expansion-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1096-brace-expansion-ii) |
+| [1106-parsing-a-boolean-expression](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1106-parsing-a-boolean-expression) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0044-wildcard-matching) |
+| [1106-parsing-a-boolean-expression](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1106-parsing-a-boolean-expression) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1096-brace-expansion-ii) |
+| [1106-parsing-a-boolean-expression](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1106-parsing-a-boolean-expression) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/rutik-bhendarkar/https-github.com-rutik-bhendarkar-leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
